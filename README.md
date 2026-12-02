@@ -51,7 +51,7 @@ to upstream. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a skill.
 
 <!-- catalog:start -->
 
-**148 skills** in 12 categories, **9 collections** and **2 plugins** referenced.
+**149 skills** in 12 categories, **9 collections** and **2 plugins** referenced.
 
 ### agents — Agent runtimes, MCP, computer use, automation of other software
 
@@ -191,6 +191,7 @@ to upstream. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a skill.
 | [blogwatcher](skills/knowledge/blogwatcher) | Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool. | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill blogwatcher -y` |
 | [excalidraw](skills/knowledge/excalidraw) | Hand-drawn Excalidraw JSON diagrams (arch, flow, seq). | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill excalidraw -y` |
 | [graphify](skills/knowledge/graphify) | Use for any question about a codebase, its architecture, file relationships, or project content — especially… | [safishamsi/graphify](https://github.com/safishamsi/graphify) | `npx -y skills add sleeperagentai/skills --skill graphify -y` |
+| [interactive-architecture-diagram](skills/knowledge/interactive-architecture-diagram) | Create interactive, animated architecture diagrams in framework-free JS + SVG, delivered as a self-contained… | local | `npx -y skills add sleeperagentai/skills --skill interactive-architecture-diagram -y` |
 | [llm-wiki](skills/knowledge/llm-wiki) | Karpathy's LLM Wiki: build/query interlinked markdown KB. | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill llm-wiki -y` |
 | [polymarket](skills/knowledge/polymarket) | Query Polymarket: markets, prices, orderbooks, history. | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill polymarket -y` |
 | [research-paper-writing](skills/knowledge/research-paper-writing) | Write ML papers for NeurIPS/ICML/ICLR: design→submit. | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill research-paper-writing -y` |

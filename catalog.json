@@ -240,7 +240,7 @@
   "counts": {
     "collections": 9,
     "plugins": 2,
-    "skills": 148
+    "skills": 149
   },
   "default_branch": "main",
   "plugins": [
@@ -3913,6 +3913,45 @@
         "query"
       ],
       "triggers": [],
+      "vendored": true
+    },
+    {
+      "added": "2026-12-02",
+      "aliases": [
+        "animated-architecture-diagram",
+        "interactive-architecture-design"
+      ],
+      "category": "knowledge",
+      "category_label": "Knowledge graphs, diagrams, research, wikis and documentation tooling",
+      "compatibility": "",
+      "description": "Create interactive, animated architecture diagrams in framework-free JS + SVG, delivered as a self-contained artifact or a drop-in module. Use for any request to diagram, visualize or animate a system, service, network, pipeline or infrastructure design.",
+      "install": {
+        "global": "npx -y skills add sleeperagentai/skills --skill interactive-architecture-diagram -g -y",
+        "project": "npx -y skills add sleeperagentai/skills --skill interactive-architecture-diagram -y"
+      },
+      "kind": "skill",
+      "license": "MIT",
+      "name": "interactive-architecture-diagram",
+      "path": "skills/knowledge/interactive-architecture-diagram",
+      "source": {
+        "note": "The repo owner's own skill, uploaded to their Claude account (My Uploads).",
+        "origin": "Claude account skill, copied 2026-12-02 from the synced SKILL.md (sha256 0789bd32f81d2b5ce3eed4edb4f34d39ca13eeb7373acc1e1761482fd295b18e)",
+        "type": "local"
+      },
+      "tags": [
+        "animation",
+        "architecture",
+        "diagram",
+        "interactive",
+        "svg",
+        "visualization"
+      ],
+      "triggers": [
+        "animate a system",
+        "interactive architecture diagram",
+        "request flow diagram",
+        "visualize our architecture"
+      ],
       "vendored": true
     },
     {
