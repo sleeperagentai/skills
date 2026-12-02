@@ -14,10 +14,16 @@ catalog and opens the PR. This page describes what it does so the same can be do
    upstream repo's `LICENSE` into the folder. Upstreams without any license may only be added as a
    `collections/` pointer or with `license_note` explaining the gap.
 5. No nested `SKILL.md` below `skills/<category>/<name>/`; flatten sub-skills into their own folders.
-6. Keep single files under 5 MB and the folder reasonably small; drop demo media.
-7. Never commit secrets. The global pre-commit hook runs gitleaks; placeholders like
+6. Keep single files under 5 MB and the folder reasonably small; drop upstream demo media.
+7. Every skill has a `README.md` written for this repo: one or two sentences on what the skill
+   does, two or three example prompts, and an example output. Skills with visual output show a
+   real capture in `readme-media/` (PNG up to 400 KB, GIF up to 2 MB); other outputs are a short
+   sample marked as illustrative unless they come from a real run. `README.md` and
+   `readme-media/` are repo additions and do not count as modifying upstream files. If the
+   upstream ships its own `README.md`, keep it as is.
+8. Never commit secrets. The global pre-commit hook runs gitleaks; placeholders like
    `ghp_xxxxxxxx` are fine.
-8. Commit messages are plain descriptions. No AI attribution lines or `Co-Authored-By` trailers.
+9. Commit messages are plain descriptions. No AI attribution lines or `Co-Authored-By` trailers.
 
 ## Steps
 
