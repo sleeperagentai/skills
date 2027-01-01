@@ -240,7 +240,7 @@
   "counts": {
     "collections": 9,
     "plugins": 2,
-    "skills": 149
+    "skills": 151
   },
   "default_branch": "main",
   "plugins": [
@@ -3270,6 +3270,89 @@
         "pull-request"
       ],
       "triggers": [],
+      "vendored": true
+    },
+    {
+      "added": "2027-01-01",
+      "aliases": [
+        "idea-brainstorm",
+        "idea-to-prd",
+        "product-idea"
+      ],
+      "category": "engineering",
+      "category_label": "Software engineering practice: planning, TDD, review, debugging, APIs, shipping",
+      "compatibility": "",
+      "description": "Takes a raw product idea to an approved brief, principles and PRD by grilling the user at every step and logging each decision they make. Orchestrates interview-me, deep-research, idea-refine, grilling and spec-driven-development; hands over to product-scaffold.",
+      "install": {
+        "global": "npx -y skills add sleeperagentai/skills --skill product-brainstorm -g -y",
+        "project": "npx -y skills add sleeperagentai/skills --skill product-brainstorm -y"
+      },
+      "kind": "skill",
+      "license": "MIT",
+      "name": "product-brainstorm",
+      "path": "skills/engineering/product-brainstorm",
+      "source": {
+        "note": "Written for this repository by its owner.",
+        "origin": "Authored in this repository, 2027-01-01",
+        "type": "local"
+      },
+      "tags": [
+        "brainstorm",
+        "decisions",
+        "grilling",
+        "idea",
+        "prd",
+        "principles",
+        "product"
+      ],
+      "triggers": [
+        "I have a product idea",
+        "brainstorm an idea",
+        "flesh this out",
+        "idea to prd"
+      ],
+      "vendored": true
+    },
+    {
+      "added": "2027-01-01",
+      "aliases": [
+        "brief-to-repo",
+        "project-scaffold",
+        "repo-scaffold"
+      ],
+      "category": "engineering",
+      "category_label": "Software engineering practice: planning, TDD, review, debugging, APIs, shipping",
+      "compatibility": "",
+      "description": "Takes an approved product brief to a created, scaffolded and merged repository: architecture diagram, specs, ADRs, the GitHub repository through the cloud-infrastructure Terraform repo, workspace, CI and a build plan. Grills the user on every choice; the user only decides and approves, Claude does the rest including merging.",
+      "install": {
+        "global": "npx -y skills add sleeperagentai/skills --skill product-scaffold -g -y",
+        "project": "npx -y skills add sleeperagentai/skills --skill product-scaffold -y"
+      },
+      "kind": "skill",
+      "license": "MIT",
+      "name": "product-scaffold",
+      "path": "skills/engineering/product-scaffold",
+      "source": {
+        "note": "Written for this repository by its owner.",
+        "origin": "Authored in this repository, 2027-01-01",
+        "type": "local"
+      },
+      "tags": [
+        "adr",
+        "architecture",
+        "ci",
+        "monorepo",
+        "repository",
+        "scaffold",
+        "specs",
+        "terraform"
+      ],
+      "triggers": [
+        "architecture for this idea",
+        "scaffold this",
+        "set up the repo",
+        "start the project"
+      ],
       "vendored": true
     },
     {

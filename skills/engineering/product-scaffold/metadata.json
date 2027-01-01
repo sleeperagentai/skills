@@ -1,0 +1,41 @@
+{
+  "added": "2027-01-01",
+  "added_by": "manual",
+  "aliases": [
+    "project-scaffold",
+    "repo-scaffold",
+    "brief-to-repo"
+  ],
+  "category": "engineering",
+  "description": "Takes an approved product brief to a created, scaffolded and merged repository: architecture diagram, specs, ADRs, the GitHub repository through the cloud-infrastructure Terraform repo, workspace, CI and a build plan. Grills the user on every choice; the user only decides and approves, Claude does the rest including merging.",
+  "install": {
+    "global": "npx -y skills add sleeperagentai/skills --skill product-scaffold -g -y",
+    "project": "npx -y skills add sleeperagentai/skills --skill product-scaffold -y"
+  },
+  "license": "MIT",
+  "modified": false,
+  "name": "product-scaffold",
+  "schema_version": 1,
+  "source": {
+    "note": "Written for this repository by its owner.",
+    "origin": "Authored in this repository, 2027-01-01",
+    "type": "local"
+  },
+  "tags": [
+    "scaffold",
+    "architecture",
+    "repository",
+    "terraform",
+    "adr",
+    "specs",
+    "ci",
+    "monorepo"
+  ],
+  "triggers": [
+    "scaffold this",
+    "set up the repo",
+    "architecture for this idea",
+    "start the project"
+  ],
+  "vendored": true
+}

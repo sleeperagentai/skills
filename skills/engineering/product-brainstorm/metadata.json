@@ -1,0 +1,40 @@
+{
+  "added": "2027-01-01",
+  "added_by": "manual",
+  "aliases": [
+    "idea-brainstorm",
+    "product-idea",
+    "idea-to-prd"
+  ],
+  "category": "engineering",
+  "description": "Takes a raw product idea to an approved brief, principles and PRD by grilling the user at every step and logging each decision they make. Orchestrates interview-me, deep-research, idea-refine, grilling and spec-driven-development; hands over to product-scaffold.",
+  "install": {
+    "global": "npx -y skills add sleeperagentai/skills --skill product-brainstorm -g -y",
+    "project": "npx -y skills add sleeperagentai/skills --skill product-brainstorm -y"
+  },
+  "license": "MIT",
+  "modified": false,
+  "name": "product-brainstorm",
+  "schema_version": 1,
+  "source": {
+    "note": "Written for this repository by its owner.",
+    "origin": "Authored in this repository, 2027-01-01",
+    "type": "local"
+  },
+  "tags": [
+    "brainstorm",
+    "product",
+    "idea",
+    "prd",
+    "principles",
+    "grilling",
+    "decisions"
+  ],
+  "triggers": [
+    "brainstorm an idea",
+    "I have a product idea",
+    "flesh this out",
+    "idea to prd"
+  ],
+  "vendored": true
+}
