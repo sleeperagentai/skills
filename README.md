@@ -51,7 +51,7 @@ to upstream. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a skill.
 
 <!-- catalog:start -->
 
-**149 skills** in 12 categories, **9 collections** and **2 plugins** referenced.
+**151 skills** in 12 categories, **9 collections** and **2 plugins** referenced.
 
 ### agents — Agent runtimes, MCP, computer use, automation of other software
 
@@ -162,6 +162,8 @@ to upstream. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a skill.
 | [plan](skills/engineering/plan) | Plan mode: write markdown plan to .hermes/plans/, no exec. | local | `npx -y skills add sleeperagentai/skills --skill plan -y` |
 | [planning-and-task-breakdown](skills/engineering/planning-and-task-breakdown) | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into im… | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx -y skills add sleeperagentai/skills --skill planning-and-task-breakdown -y` |
 | [pr](skills/engineering/pr) | Use when writing a PR body. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/4ae2317ddb22b046e26455e4f9c9b3aaaf62212d/skills/engineering/pr) | `npx -y skills add sleeperagentai/skills --skill pr -y` |
+| [product-brainstorm](skills/engineering/product-brainstorm) | Takes a raw product idea to an approved brief, principles and PRD by grilling the user at every step and logg… | local | `npx -y skills add sleeperagentai/skills --skill product-brainstorm -y` |
+| [product-scaffold](skills/engineering/product-scaffold) | Takes an approved product brief to a created, scaffolded and merged repository: architecture diagram, specs,… | local | `npx -y skills add sleeperagentai/skills --skill product-scaffold -y` |
 | [python-debugpy](skills/engineering/python-debugpy) | Debug Python: pdb REPL + debugpy remote (DAP). | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `npx -y skills add sleeperagentai/skills --skill python-debugpy -y` |
 | [rate-limiting-go](skills/engineering/rate-limiting-go) | Rate limit Go HTTP APIs | local | `npx -y skills add sleeperagentai/skills --skill rate-limiting-go -y` |
 | [security-and-hardening](skills/engineering/security-and-hardening) | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling u… | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx -y skills add sleeperagentai/skills --skill security-and-hardening -y` |
